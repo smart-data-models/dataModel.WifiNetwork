@@ -7,7 +7,7 @@ Version: 0.1.1
 This entity describes an Access Point which is a networking hardware that generates a wireless network and allows other Wi-Fi devices to connect to it
 ### Specification
 
-Link to the [interactive specification](https://swagger.lab.fiware.org/?url=https://smart-data-models.github.io/dataModel.WifiNetwork/AccessPoint/swagger.yaml)
+Link to the [interactive specification](https://smart-data-models.github.io/data-models/swagger-viewer/?url=https://smart-data-models.github.io/dataModel.WifiNetwork/AccessPoint/swagger.yaml)
 
 Link to the [specification](https://github.com/smart-data-models/dataModel.WifiNetwork/blob/master/AccessPoint/doc/spec.md)
 

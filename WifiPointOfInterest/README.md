@@ -7,7 +7,7 @@ Version: 0.1.0
 This entity describes a Point of Interest that has a wireless network
 ### Specification
 
-Link to the [interactive specification](https://swagger.lab.fiware.org/?url=https://smart-data-models.github.io/dataModel.WifiNetwork/WifiPointOfInterest/swagger.yaml)
+Link to the [interactive specification](https://smart-data-models.github.io/data-models/swagger-viewer/?url=https://smart-data-models.github.io/dataModel.WifiNetwork/WifiPointOfInterest/swagger.yaml)
 
 Link to the [specification](https://github.com/smart-data-models/dataModel.WifiNetwork/blob/master/WifiPointOfInterest/doc/spec.md)
 
